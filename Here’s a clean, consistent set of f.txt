@@ -1,0 +1,469 @@
+Here’s a clean, consistent set of files for your **MenstruationEdu (Girl Scouts Gold Award Project)** website. Each page shares the same navigation, your video page has the logo + text overlay, and step‑by‑step instructions are next to the video.
+
+---
+
+### `index.html`
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MenstruationEdu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MenstruationEdu</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="video.html">Demo Video</a>
+      <a href="products.html">Products</a>
+      <a href="hygiene.html">Hygiene</a>
+      <a href="cleanliness.html">Cleanliness</a>
+      <a href="reproductive.html">Reproductive System</a>
+      <a href="qa.html">Q&A</a>
+      <a href="myths.html">Myths</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Welcome</h2>
+    <p>
+      This website is part of my Girl Scouts Gold Award project. It provides accurate, youth‑friendly
+      information about menstruation, hygiene, and reproductive health.
+    </p>
+  </main>
+
+  <footer>
+    <p>© 2025 MenstruationEdu | Girl Scouts Gold Award Project</p>
+  </footer>
+</body>
+</html>
+```
+
+---
+
+### `video.html`
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo Video - MenstruationEdu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MenstruationEdu</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="video.html">Demo Video</a>
+      <a href="products.html">Products</a>
+      <a href="hygiene.html">Hygiene</a>
+      <a href="cleanliness.html">Cleanliness</a>
+      <a href="reproductive.html">Reproductive System</a>
+      <a href="qa.html">Q&A</a>
+      <a href="myths.html">Myths</a>
+    </nav>
+  </header>
+
+  <main class="video-container">
+    <div class="video-wrapper">
+      <video controls>
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="logo-overlay">
+        <img src="gold-award.png" alt="Girl Scouts Gold Award Logo">
+        <p>Girl Scouts Gold Award</p>
+      </div>
+    </div>
+
+    <aside class="instructions">
+      <h2>Step-by-Step Instructions</h2>
+      <p>Follow these simple steps for proper pad application:</p>
+      <ol>
+        <li>Wash your hands thoroughly with soap and water.</li>
+        <li>Remove the pad from its wrapper and unfold it completely.</li>
+        <li>Peel off the backing strip to expose the adhesive.</li>
+        <li>Center the pad in your underwear with the adhesive side down.</li>
+        <li>Press down firmly to ensure the pad sticks properly.</li>
+        <li>If the pad has wings, wrap them around the underwear.</li>
+      </ol>
+    </aside>
+  </main>
+
+  <footer>
+    <p>© 2025 MenstruationEdu | Girl Scouts Gold Award Project</p>
+  </footer>
+</body>
+</html>
+```
+
+---
+
+### `products.html`
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menstrual Products - MenstruationEdu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MenstruationEdu</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="video.html">Demo Video</a>
+      <a href="products.html">Products</a>
+      <a href="hygiene.html">Hygiene</a>
+      <a href="cleanliness.html">Cleanliness</a>
+      <a href="reproductive.html">Reproductive System</a>
+      <a href="qa.html">Q&A</a>
+      <a href="myths.html">Myths</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Menstrual Product Information</h2>
+    <table>
+      <tr>
+        <th>Product</th>
+        <th>Pros</th>
+        <th>Cons</th>
+      </tr>
+      <tr>
+        <td>Pads</td>
+        <td>Easy to use, widely available</td>
+        <td>Less eco-friendly, can shift</td>
+      </tr>
+      <tr>
+        <td>Tampons</td>
+        <td>Discreet, good for swimming</td>
+        <td>Risk of TSS if misused</td>
+      </tr>
+      <tr>
+        <td>Menstrual Cups</td>
+        <td>Eco-friendly, reusable</td>
+        <td>Learning curve, cleaning required</td>
+      </tr>
+      <tr>
+        <td>Period Underwear</td>
+        <td>Comfortable, reusable</td>
+        <td>High upfront cost</td>
+      </tr>
+    </table>
+  </main>
+
+  <footer>
+    <p>© 2025 MenstruationEdu | Girl Scouts Gold Award Project</p>
+  </footer>
+</body>
+</html>
+```
+
+---
+
+### `hygiene.html`
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hygiene Tips - MenstruationEdu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MenstruationEdu</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="video.html">Demo Video</a>
+      <a href="products.html">Products</a>
+      <a href="hygiene.html">Hygiene</a>
+      <a href="cleanliness.html">Cleanliness</a>
+      <a href="reproductive.html">Reproductive System</a>
+      <a href="qa.html">Q&A</a>
+      <a href="myths.html">Myths</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Hygiene Tips</h2>
+    <ul>
+      <li>Change your pad or tampon every 4–8 hours.</li>
+      <li>Wash your hands before and after changing products.</li>
+      <li>Dispose of products properly—never flush them.</li>
+      <li>Wear breathable cotton underwear.</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>© 2025 MenstruationEdu | Girl Scouts Gold Award Project</p>
+  </footer>
+</body>
+</html>
+```
+
+---
+
+### `cleanliness.html`
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cleanliness - MenstruationEdu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MenstruationEdu</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="video.html">Demo Video</a>
+      <a href="products.html">Products</a>
+      <a href="hygiene.html">Hygiene</a>
+      <a href="cleanliness.html">Cleanliness</a>
+      <a href="reproductive.html">Reproductive System</a>
+      <a href="qa.html">Q&A</a>
+      <a href="myths.html">Myths</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Why Cleanliness Matters</h2>
+    <p>
+      Practicing good menstrual hygiene is crucial to prevent infections, reduce discomfort, and
+      maintain overall health.
+    </p>
+  </main>
+
+  <footer>
+    <p>© 2025 MenstruationEdu | Girl Scouts Gold Award Project</p>
+  </footer>
+</body>
+</html>
+```
+
+---
+
+### `reproductive.html`
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reproductive System - MenstruationEdu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MenstruationEdu</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="video.html">Demo Video</a>
+      <a href="products.html">Products</a>
+      <a href="hygiene.html">Hygiene</a>
+      <a href="cleanliness.html">Cleanliness</a>
+      <a href="reproductive.html">Reproductive System</a>
+      <a href="qa.html">Q&A</a>
+      <a href="myths.html">Myths</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Reproductive System Overview</h2>
+    <img src="reproductive-diagram.png" alt="Reproductive System Diagram">
+    <p>
+      The menstrual cycle is part of the female reproductive system. It involves the ovaries,
+      fallopian tubes, uterus, and vagina. Each month, the body prepares for pregnancy, and if no
+      fertilization occurs, menstruation happens.
+    </p>
+  </main>
+
+  <footer>
+    <p>© 2025 MenstruationEdu | Girl Scouts Gold Award Project</p>
+  </footer>
+</body>
+</html>
+```
+
+---
+
+### `qa.html`
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q&A - MenstruationEdu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MenstruationEdu</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="video.html">Demo Video</a>
+      <a href="products.html">Products</a>
+      <a href="hygiene.html">Hygiene</a>
+      <a href="cleanliness.html">Cleanliness</a>
+      <a href="reproductive.html">Reproductive System</a>
+      <a href="qa.html">Q&A</a>
+      <a href="myths.html">Myths</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Q&A with Dr. Vani Venkatachalam</h2>
+    <p>Here are answers to common questions about menstruation from young girls:</p>
+    <div class="qa-list">
+      <p><strong>Q:</strong> Why are my periods so different from my friends?<br>
+         <strong>A:</strong> Every girl's body is different. Some have shorter periods than others; some bleed less and some bleed more...</p>
+      <!-- Add remaining Q&A entries here -->
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 MenstruationEdu | Girl Scouts Gold Award Project</p>
+  </footer>
+</body>
+</html>
+```
+
+---
+
+### `myths.html`
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menstrual Myths - MenstruationEdu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MenstruationEdu</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="video.html">Demo Video</a>
+      <a href="products.html">Products</a>
+      <a href="hygiene.html">Hygiene</a>
+      <a href="cleanliness.html">Cleanliness</a>
+      <a href="reproductive.html">Reproductive System</a>
+      <a href="qa.html">Q&A</a>
+      <a href="myths.html">Myths</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Menstrual Myths vs Facts</h2>
+    <ul>
+      <li><strong>Myth:</strong> You cannot swim on your period.<br><strong>Fact:</strong> You can, especially with tampons or menstrual cups.</li>
+      <li><strong>Myth:</strong> Periods are dirty.<br><strong>Fact:</strong> Menstruation is a healthy, natural process.</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>© 2025 MenstruationEdu | Girl Scouts Gold Award Project</p>
+  </footer>
+</body>
+</html>
+```
+
+---
+
+### `style.css`
+```css
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+header {
+  background: #c2185b;
+  color: white;
+  padding: 10px 20px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+main {
+  padding: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #f4f4f4;
+  margin-top: 20px;
+}
+
+/* Video & overlay */
+.video-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.video-wrapper {
+  position: relative;
+}
+
+.logo-overlay {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(255,255,255,0.8);
+  padding: 5px;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.logo-overlay img {
+  width: 40px;
+  display: block;
+  margin: 0 auto;
+}
+
+.instructions ol {
+  padding-left: 20px;
+}
+```
+
+---
+
+### `script.js`
+```js
+// Placeholder JS file in case you want to add interactivity later.
+console.log("MenstruationEdu loaded");
+```
+
+---
+
+👉 Now you’ll just need to drop in your actual `video.mp4`, `gold-award.png`, and (optionally) `reproductive-diagram.png`.  
+
+Would you like me to also generate the **README.md** file so your GitHub repo looks polished when someone lands on it?
